@@ -1,0 +1,6 @@
+{
+  "name": "Troll Level: Die Again",
+  "description": "A 2D troll platformer featuring 200 challenges and trap-based funny death choreography across 5 worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
